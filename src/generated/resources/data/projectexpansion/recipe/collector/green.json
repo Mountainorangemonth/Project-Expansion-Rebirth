@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:matter/green",
+	"ingredients": [
+		"projectexpansion:cyan_collector",
+		"projectexpansion:green_matter"
+	],
+	"result": {
+		"id": "projectexpansion:green_collector"
+	}
+}

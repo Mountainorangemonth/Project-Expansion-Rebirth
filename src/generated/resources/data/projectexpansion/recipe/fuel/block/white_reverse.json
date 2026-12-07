@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/white",
+	"ingredients": [
+		"projectexpansion:white_fuel_block"
+	],
+	"result": {
+		"id": "projectexpansion:white_fuel",
+		"count": 9
+	}
+}

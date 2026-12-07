@@ -1,0 +1,20 @@
+.idea/
+.idea_modules/
+out/
+*.class
+*.log
+*.jar
+.gradle
+build/
+**/build/
+run/
+bin/
+src/generated/resources/.cache
+gradle-app.setting
+.gradletasknamecache
+
+# Third-party jars (Equivox, Jade). See README for how to fetch them.
+libs/
+
+# Keep the wrapper jar
+!gradle/wrapper/gradle-wrapper.jar

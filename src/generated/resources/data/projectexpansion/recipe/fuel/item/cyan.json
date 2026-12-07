@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/cyan",
+	"ingredients": [
+		"equivox:philosophers_stone",
+		"projectexpansion:blue_fuel",
+		"projectexpansion:blue_fuel",
+		"projectexpansion:blue_fuel",
+		"projectexpansion:blue_fuel"
+	],
+	"result": {
+		"id": "projectexpansion:cyan_fuel"
+	}
+}

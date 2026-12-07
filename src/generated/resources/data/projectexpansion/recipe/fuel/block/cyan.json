@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/cyan",
+	"ingredients": [
+		"projectexpansion:cyan_fuel",
+		"projectexpansion:cyan_fuel",
+		"projectexpansion:cyan_fuel",
+		"projectexpansion:cyan_fuel",
+		"projectexpansion:cyan_fuel",
+		"projectexpansion:cyan_fuel",
+		"projectexpansion:cyan_fuel",
+		"projectexpansion:cyan_fuel",
+		"projectexpansion:cyan_fuel"
+	],
+	"result": {
+		"id": "projectexpansion:cyan_fuel_block"
+	}
+}

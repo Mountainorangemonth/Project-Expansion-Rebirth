@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:star",
+	"ingredients": [
+		"projectexpansion:gargantuan_star_vier",
+		"projectexpansion:gargantuan_star_vier",
+		"projectexpansion:gargantuan_star_vier",
+		"projectexpansion:gargantuan_star_vier"
+	],
+	"result": {
+		"id": "projectexpansion:gargantuan_star_sphere"
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "projectexpansion:matter/cyan",
+	"pattern": [
+		"CCC",
+		"CCC",
+		"CCC"
+	],
+	"key": {
+		"C": "projectexpansion:cyan_collector"
+	},
+	"result": {
+		"id": "projectexpansion:cyan_compressed_collector"
+	}
+}

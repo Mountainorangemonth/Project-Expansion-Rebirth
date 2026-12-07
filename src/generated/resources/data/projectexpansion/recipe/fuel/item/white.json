@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/white",
+	"ingredients": [
+		"equivox:philosophers_stone",
+		"projectexpansion:orange_fuel",
+		"projectexpansion:orange_fuel",
+		"projectexpansion:orange_fuel",
+		"projectexpansion:orange_fuel"
+	],
+	"result": {
+		"id": "projectexpansion:white_fuel"
+	}
+}

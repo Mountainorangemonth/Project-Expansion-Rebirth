@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "projectexpansion:matter/orange",
+	"pattern": [
+		"CLC",
+		"RRR",
+		"RRR"
+	],
+	"key": {
+		"L": "projectexpansion:orange_emc_link",
+		"C": "projectexpansion:orange_compressed_collector",
+		"R": "projectexpansion:orange_relay"
+	},
+	"result": {
+		"id": "projectexpansion:orange_power_flower"
+	}
+}

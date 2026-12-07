@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:matter/red",
+	"ingredients": [
+		"projectexpansion:dark_collector",
+		"equivox:red_matter"
+	],
+	"result": {
+		"id": "projectexpansion:red_collector"
+	}
+}

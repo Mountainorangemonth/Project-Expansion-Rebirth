@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"LCL",
+		"CSC",
+		"LCL"
+	],
+	"key": {
+		"L": "projectexpansion:final_emc_link",
+		"C": "equivox:condenser_mk2",
+		"S": "projectexpansion:final_star_shard"
+	},
+	"result": {
+		"id": "projectexpansion:transmutation_interface"
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:matter/white",
+	"ingredients": [
+		"projectexpansion:orange_collector",
+		"projectexpansion:white_matter"
+	],
+	"result": {
+		"id": "projectexpansion:white_collector"
+	}
+}

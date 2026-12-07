@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/orange",
+	"ingredients": [
+		"projectexpansion:orange_matter_block"
+	],
+	"result": {
+		"id": "projectexpansion:orange_matter",
+		"count": 4
+	}
+}

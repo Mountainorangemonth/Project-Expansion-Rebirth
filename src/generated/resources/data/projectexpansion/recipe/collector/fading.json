@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:matter/fading",
+	"ingredients": [
+		"projectexpansion:white_collector",
+		"projectexpansion:fading_matter"
+	],
+	"result": {
+		"id": "projectexpansion:fading_collector"
+	}
+}

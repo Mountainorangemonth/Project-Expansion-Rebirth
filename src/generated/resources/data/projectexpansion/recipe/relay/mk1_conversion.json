@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:matter/basic",
+	"ingredients": [
+		"equivox:relay_mk1"
+	],
+	"result": {
+		"id": "projectexpansion:basic_relay"
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"LCL",
+		"PMR",
+		"LDL"
+	],
+	"key": {
+		"L": "projectexpansion:basic_emc_link",
+		"C": "projectexpansion:basic_collector",
+		"P": "projectexpansion:basic_power_flower",
+		"M": "minecraft:lime_dye",
+		"R": "equivox:relay_mk1",
+		"D": "equivox:dark_matter"
+	},
+	"result": {
+		"id": "projectexpansion:matter_upgrader"
+	}
+}

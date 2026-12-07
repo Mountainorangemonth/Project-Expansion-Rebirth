@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "projectexpansion:matter/white",
+	"pattern": [
+		"LMH",
+		"TCT",
+		"HML"
+	],
+	"key": {
+		"L": "equivox:low_covalence_dust",
+		"M": "equivox:medium_covalence_dust",
+		"H": "equivox:high_covalence_dust",
+		"T": "projectexpansion:white_matter",
+		"C": "projectexpansion:orange_emc_link"
+	},
+	"result": {
+		"id": "projectexpansion:white_emc_link"
+	}
+}

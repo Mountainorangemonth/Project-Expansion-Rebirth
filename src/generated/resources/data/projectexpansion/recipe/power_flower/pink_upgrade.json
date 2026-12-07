@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "projectexpansion:matter/pink",
+	"pattern": [
+		"CLC",
+		"RPR",
+		"RRR"
+	],
+	"key": {
+		"L": "projectexpansion:pink_emc_link",
+		"C": "projectexpansion:pink_compressed_collector",
+		"R": "projectexpansion:pink_relay",
+		"P": "projectexpansion:magenta_power_flower"
+	},
+	"result": {
+		"id": "projectexpansion:pink_power_flower"
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/lime",
+	"ingredients": [
+		"projectexpansion:lime_fuel",
+		"projectexpansion:lime_fuel",
+		"projectexpansion:lime_fuel",
+		"projectexpansion:lime_fuel",
+		"projectexpansion:lime_fuel",
+		"projectexpansion:lime_fuel",
+		"projectexpansion:lime_fuel",
+		"projectexpansion:lime_fuel",
+		"projectexpansion:lime_fuel"
+	],
+	"result": {
+		"id": "projectexpansion:lime_fuel_block"
+	}
+}

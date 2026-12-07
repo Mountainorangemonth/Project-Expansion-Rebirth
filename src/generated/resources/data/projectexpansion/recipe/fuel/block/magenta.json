@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/magenta",
+	"ingredients": [
+		"projectexpansion:magenta_fuel",
+		"projectexpansion:magenta_fuel",
+		"projectexpansion:magenta_fuel",
+		"projectexpansion:magenta_fuel",
+		"projectexpansion:magenta_fuel",
+		"projectexpansion:magenta_fuel",
+		"projectexpansion:magenta_fuel",
+		"projectexpansion:magenta_fuel",
+		"projectexpansion:magenta_fuel"
+	],
+	"result": {
+		"id": "projectexpansion:magenta_fuel_block"
+	}
+}

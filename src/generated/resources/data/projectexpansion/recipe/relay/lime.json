@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:matter/lime",
+	"ingredients": [
+		"projectexpansion:green_relay",
+		"projectexpansion:lime_matter"
+	],
+	"result": {
+		"id": "projectexpansion:lime_relay"
+	}
+}

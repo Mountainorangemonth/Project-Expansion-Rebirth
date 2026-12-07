@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:matter/dark",
+	"ingredients": [
+		"projectexpansion:basic_relay",
+		"equivox:dark_matter"
+	],
+	"result": {
+		"id": "projectexpansion:dark_relay"
+	}
+}

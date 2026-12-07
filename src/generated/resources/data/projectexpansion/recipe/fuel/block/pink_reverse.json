@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/pink",
+	"ingredients": [
+		"projectexpansion:pink_fuel_block"
+	],
+	"result": {
+		"id": "projectexpansion:pink_fuel",
+		"count": 9
+	}
+}

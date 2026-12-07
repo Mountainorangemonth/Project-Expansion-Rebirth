@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:matter/purple",
+	"ingredients": [
+		"projectexpansion:pink_collector",
+		"projectexpansion:purple_matter"
+	],
+	"result": {
+		"id": "projectexpansion:purple_collector"
+	}
+}

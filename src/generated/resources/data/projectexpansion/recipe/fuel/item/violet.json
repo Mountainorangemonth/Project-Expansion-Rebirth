@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/violet",
+	"ingredients": [
+		"equivox:philosophers_stone",
+		"projectexpansion:purple_fuel",
+		"projectexpansion:purple_fuel",
+		"projectexpansion:purple_fuel",
+		"projectexpansion:purple_fuel"
+	],
+	"result": {
+		"id": "projectexpansion:violet_fuel"
+	}
+}

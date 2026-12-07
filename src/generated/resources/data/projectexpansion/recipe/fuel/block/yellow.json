@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/yellow",
+	"ingredients": [
+		"projectexpansion:yellow_fuel",
+		"projectexpansion:yellow_fuel",
+		"projectexpansion:yellow_fuel",
+		"projectexpansion:yellow_fuel",
+		"projectexpansion:yellow_fuel",
+		"projectexpansion:yellow_fuel",
+		"projectexpansion:yellow_fuel",
+		"projectexpansion:yellow_fuel",
+		"projectexpansion:yellow_fuel"
+	],
+	"result": {
+		"id": "projectexpansion:yellow_fuel_block"
+	}
+}

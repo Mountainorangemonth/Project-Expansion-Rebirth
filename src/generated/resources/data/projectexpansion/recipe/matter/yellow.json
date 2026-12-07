@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "projectexpansion:matter/yellow",
+	"pattern": [
+		"FMF",
+		"FMF",
+		"FMF"
+	],
+	"key": {
+		"F": "projectexpansion:lime_fuel",
+		"M": "projectexpansion:lime_matter"
+	},
+	"result": {
+		"id": "projectexpansion:yellow_matter"
+	}
+}

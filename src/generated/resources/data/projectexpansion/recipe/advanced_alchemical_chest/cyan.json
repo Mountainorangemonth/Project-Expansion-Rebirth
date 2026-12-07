@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "projectexpansion:advanced_alchemical_chest/cyan",
+	"pattern": [
+		"DLD",
+		"MBM",
+		"HLH"
+	],
+	"key": {
+		"D": "equivox:dark_matter",
+		"L": "equivox:low_covalence_dust",
+		"M": "equivox:medium_covalence_dust",
+		"H": "equivox:high_covalence_dust",
+		"B": "equivox:cyan_alchemical_bag"
+	},
+	"result": {
+		"id": "projectexpansion:cyan_advanced_alchemical_chest"
+	}
+}

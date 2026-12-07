@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:star",
+	"ingredients": [
+		"projectexpansion:magnum_star_omega",
+		"projectexpansion:magnum_star_omega",
+		"projectexpansion:magnum_star_omega",
+		"projectexpansion:magnum_star_omega"
+	],
+	"result": {
+		"id": "projectexpansion:colossal_star_ein"
+	}
+}

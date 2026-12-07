@@ -1,0 +1,109 @@
+plugins {
+    id 'java-library'
+    id 'idea'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+version = project.mod_version
+group = mod_group_id
+
+base {
+    archivesName = "${mod_id}-${minecraft_version}"
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+neoForge {
+    version = project.neo_version
+
+    runs {
+        client {
+            client()
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+
+        server {
+            server()
+            programArgument '--nogui'
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+
+        data {
+            data()
+            programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
+        }
+
+        configureEach {
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+    }
+
+    mods {
+        projectexpansion {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+sourceSets {
+    main {
+        resources {
+            srcDir 'src/generated/resources'
+        }
+        java {
+            // Optional integrations that do not have 26.1.2 builds yet
+            // (JEI/EMI/Curios/TOP/WTHIT)
+            exclude '**/integrations/jei/**'
+            exclude '**/integrations/emi/**'
+            exclude '**/integrations/curios/**'
+            exclude '**/integrations/top/**'
+            exclude '**/integrations/wthit/**'
+            exclude '**/mixin/CollectorRecipeCategoryMixin.java'
+        }
+    }
+}
+
+repositories {
+    // Local mirror for artifacts the TLS-intercepting network drops (e.g. DevLaunch)
+    maven { url = uri("file:///D:/wdsj/复刻mod/m2") }
+}
+
+dependencies {
+    // Equivox is the 26.1.2 replacement for ProjectE. Built locally from ../equivox.
+    implementation files(project.equivox_jar)
+    // Jade (WAILA/HWYLA fork) - tooltip provider for the ownable blocks
+    compileOnly files(project.jade_jar)
+    runtimeOnly files(project.jade_jar)
+}
+
+// Expands the mods.toml template into the build output
+var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    var replaceProperties = [minecraft_version      : minecraft_version,
+                             minecraft_version_range: minecraft_version_range,
+                             neo_version            : neo_version,
+                             neo_version_range      : neo_version_range,
+                             loader_version_range   : loader_version_range,
+                             equivox_version_range  : equivox_version_range,
+                             mod_id                 : mod_id,
+                             mod_name               : mod_name,
+                             mod_license            : mod_license,
+                             mod_version            : version,
+                             mod_authors            : mod_authors,
+                             mod_description        : mod_description]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs.addAll(['-Xmaxerrs', '100000'])
+}

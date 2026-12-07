@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/fading",
+	"ingredients": [
+		"projectexpansion:fading_matter",
+		"projectexpansion:fading_matter",
+		"projectexpansion:fading_matter",
+		"projectexpansion:fading_matter"
+	],
+	"result": {
+		"id": "projectexpansion:fading_matter_block"
+	}
+}

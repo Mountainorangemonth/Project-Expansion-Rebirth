@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/lime",
+	"ingredients": [
+		"equivox:philosophers_stone",
+		"projectexpansion:green_fuel",
+		"projectexpansion:green_fuel",
+		"projectexpansion:green_fuel",
+		"projectexpansion:green_fuel"
+	],
+	"result": {
+		"id": "projectexpansion:lime_fuel"
+	}
+}

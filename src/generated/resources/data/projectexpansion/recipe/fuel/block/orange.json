@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/orange",
+	"ingredients": [
+		"projectexpansion:orange_fuel",
+		"projectexpansion:orange_fuel",
+		"projectexpansion:orange_fuel",
+		"projectexpansion:orange_fuel",
+		"projectexpansion:orange_fuel",
+		"projectexpansion:orange_fuel",
+		"projectexpansion:orange_fuel",
+		"projectexpansion:orange_fuel",
+		"projectexpansion:orange_fuel"
+	],
+	"result": {
+		"id": "projectexpansion:orange_fuel_block"
+	}
+}

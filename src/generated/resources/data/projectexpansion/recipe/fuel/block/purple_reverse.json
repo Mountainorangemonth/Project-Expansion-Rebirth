@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/purple",
+	"ingredients": [
+		"projectexpansion:purple_fuel_block"
+	],
+	"result": {
+		"id": "projectexpansion:purple_fuel",
+		"count": 9
+	}
+}

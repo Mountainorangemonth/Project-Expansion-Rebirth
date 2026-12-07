@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/magenta",
+	"ingredients": [
+		"equivox:philosophers_stone",
+		"equivox:aeternalis_fuel",
+		"equivox:aeternalis_fuel",
+		"equivox:aeternalis_fuel",
+		"equivox:aeternalis_fuel"
+	],
+	"result": {
+		"id": "projectexpansion:magenta_fuel"
+	}
+}

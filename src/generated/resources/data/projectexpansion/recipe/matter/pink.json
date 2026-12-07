@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "projectexpansion:matter/pink",
+	"pattern": [
+		"FMF",
+		"FMF",
+		"FMF"
+	],
+	"key": {
+		"F": "projectexpansion:magenta_fuel",
+		"M": "projectexpansion:magenta_matter"
+	},
+	"result": {
+		"id": "projectexpansion:pink_matter"
+	}
+}

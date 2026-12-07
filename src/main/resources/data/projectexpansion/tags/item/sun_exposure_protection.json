@@ -1,0 +1,64 @@
+{
+	"values": [
+		"equivox:dm_boots",
+		"equivox:dm_leggings",
+		"equivox:dm_chestplate",
+		"equivox:dm_helmet",
+		"equivox:rm_boots",
+		"equivox:rm_leggings",
+		"equivox:rm_chestplate",
+		"equivox:rm_helmet",
+		"equivox:gem_boots",
+		"equivox:gem_leggings",
+		"equivox:gem_chestplate",
+		"equivox:gem_helmet",
+		{
+			"id": "allthemodium:allthemodium_boots",
+			"required": false
+		},
+		{
+			"id": "allthemodium:allthemodium_leggings",
+			"required": false
+		},
+		{
+			"id": "allthemodium:allthemodium_chestplate",
+			"required": false
+		},
+		{
+			"id": "allthemodium:allthemodium_helmet",
+			"required": false
+		},
+		{
+			"id": "allthemodium:vibranium_boots",
+			"required": false
+		},
+		{
+			"id": "allthemodium:vibranium_leggings",
+			"required": false
+		},
+		{
+			"id": "allthemodium:vibranium_chestplate",
+			"required": false
+		},
+		{
+			"id": "allthemodium:vibranium_helmet",
+			"required": false
+		},
+		{
+			"id": "allthemodium:unobtainium_boots",
+			"required": false
+		},
+		{
+			"id": "allthemodium:unobtainium_leggings",
+			"required": false
+		},
+		{
+			"id": "allthemodium:unobtainium_chestplate",
+			"required": false
+		},
+		{
+			"id": "allthemodium:unobtainium_helmet",
+			"required": false
+		}
+	]
+}

@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/violet",
+	"ingredients": [
+		"projectexpansion:violet_fuel",
+		"projectexpansion:violet_fuel",
+		"projectexpansion:violet_fuel",
+		"projectexpansion:violet_fuel",
+		"projectexpansion:violet_fuel",
+		"projectexpansion:violet_fuel",
+		"projectexpansion:violet_fuel",
+		"projectexpansion:violet_fuel",
+		"projectexpansion:violet_fuel"
+	],
+	"result": {
+		"id": "projectexpansion:violet_fuel_block"
+	}
+}

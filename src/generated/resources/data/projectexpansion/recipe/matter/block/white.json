@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/white",
+	"ingredients": [
+		"projectexpansion:white_matter",
+		"projectexpansion:white_matter",
+		"projectexpansion:white_matter",
+		"projectexpansion:white_matter"
+	],
+	"result": {
+		"id": "projectexpansion:white_matter_block"
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/green",
+	"ingredients": [
+		"projectexpansion:green_matter",
+		"projectexpansion:green_matter",
+		"projectexpansion:green_matter",
+		"projectexpansion:green_matter"
+	],
+	"result": {
+		"id": "projectexpansion:green_matter_block"
+	}
+}

@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "cool.furry.mc.neoforge.projectexpansion.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EMCFormatterMixin",
+    "KnowledgeSyncChangePKTMixin",
+    "KnowledgeSyncEmcPKTMixin",
+    "KnowledgeSyncInputsAndLocksPKTMixin",
+    "KnowledgeSyncPKTMixin"
+  ],
+  "mixins": [
+    "AlchemicalBagMixin",
+    "AlchemicalCollectionMixin",
+    "AlchemicalCollectionToggleMixin",
+    "EnchantmentProcessorMixin",
+    "PacketHandlerMixin",
+    "PhilosophersStoneMixin",
+    "RemoveEMCCMDMixin",
+    "ResetEMCCMDMixin",
+    "SearchUpdatePKTMixin",
+    "SetEmcCMDMixin",
+    "ShutTheFuckUpMixin",
+    "TomeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+	}
+}

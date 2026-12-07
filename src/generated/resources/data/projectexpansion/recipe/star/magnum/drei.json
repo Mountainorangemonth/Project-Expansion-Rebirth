@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:star",
+	"ingredients": [
+		"projectexpansion:magnum_star_zwei",
+		"projectexpansion:magnum_star_zwei",
+		"projectexpansion:magnum_star_zwei",
+		"projectexpansion:magnum_star_zwei"
+	],
+	"result": {
+		"id": "projectexpansion:magnum_star_drei"
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/cyan",
+	"ingredients": [
+		"projectexpansion:cyan_matter",
+		"projectexpansion:cyan_matter",
+		"projectexpansion:cyan_matter",
+		"projectexpansion:cyan_matter"
+	],
+	"result": {
+		"id": "projectexpansion:cyan_matter_block"
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:advanced_alchemical_chest/black",
+	"ingredients": [
+		"#projectexpansion:advanced_alchemical_chest",
+		"minecraft:black_dye"
+	],
+	"result": {
+		"id": "projectexpansion:black_advanced_alchemical_chest"
+	}
+}

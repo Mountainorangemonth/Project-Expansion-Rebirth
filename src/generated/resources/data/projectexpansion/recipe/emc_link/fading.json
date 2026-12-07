@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "projectexpansion:matter/fading",
+	"pattern": [
+		"LMH",
+		"TCT",
+		"HML"
+	],
+	"key": {
+		"L": "equivox:low_covalence_dust",
+		"M": "equivox:medium_covalence_dust",
+		"H": "equivox:high_covalence_dust",
+		"T": "projectexpansion:fading_matter",
+		"C": "projectexpansion:white_emc_link"
+	},
+	"result": {
+		"id": "projectexpansion:fading_emc_link"
+	}
+}

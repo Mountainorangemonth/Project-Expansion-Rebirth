@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "projectexpansion:matter/orange",
+	"pattern": [
+		"CCC",
+		"CCC",
+		"CCC"
+	],
+	"key": {
+		"C": "projectexpansion:orange_collector"
+	},
+	"result": {
+		"id": "projectexpansion:orange_compressed_collector"
+	}
+}

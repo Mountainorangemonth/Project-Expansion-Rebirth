@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"key": {
+		"C": "equivox:condenser_mk2",
+		"M": "projectexpansion:magenta_matter_block"
+	},
+	"pattern": [
+		"MCM",
+		"CCC",
+		"MCM"
+	],
+	"result": {
+		"id": "projectexpansion:condenser_mk3"
+	},
+	"show_notification": true
+}

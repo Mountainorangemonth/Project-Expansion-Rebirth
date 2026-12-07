@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "projectexpansion:matter/magenta",
+	"pattern": [
+		"FFF",
+		"MMM",
+		"FFF"
+	],
+	"key": {
+		"F": "equivox:aeternalis_fuel",
+		"M": "equivox:red_matter"
+	},
+	"result": {
+		"id": "projectexpansion:magenta_matter"
+	}
+}

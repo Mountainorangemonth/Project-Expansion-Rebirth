@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"SFS",
+		"FBF",
+		"SFS"
+	],
+	"key": {
+		"B": "projectexpansion:master_alchemical_book",
+		"S": "projectexpansion:final_star_shard",
+		"F": "projectexpansion:final_star"
+	},
+	"result": {
+		"id": "projectexpansion:arcane_alchemical_book"
+	}
+}

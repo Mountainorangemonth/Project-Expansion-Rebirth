@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "projectexpansion:matter/pink",
+	"pattern": [
+		"LMH",
+		"TCT",
+		"HML"
+	],
+	"key": {
+		"L": "equivox:low_covalence_dust",
+		"M": "equivox:medium_covalence_dust",
+		"H": "equivox:high_covalence_dust",
+		"T": "projectexpansion:pink_matter",
+		"C": "projectexpansion:magenta_emc_link"
+	},
+	"result": {
+		"id": "projectexpansion:pink_emc_link"
+	}
+}

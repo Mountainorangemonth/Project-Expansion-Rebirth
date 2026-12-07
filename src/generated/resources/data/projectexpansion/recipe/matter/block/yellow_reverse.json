@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:fuel/yellow",
+	"ingredients": [
+		"projectexpansion:yellow_matter_block"
+	],
+	"result": {
+		"id": "projectexpansion:yellow_matter",
+		"count": 4
+	}
+}

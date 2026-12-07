@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:matter/yellow",
+	"ingredients": [
+		"projectexpansion:lime_collector",
+		"projectexpansion:yellow_matter"
+	],
+	"result": {
+		"id": "projectexpansion:yellow_collector"
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "projectexpansion:matter/violet",
+	"ingredients": [
+		"projectexpansion:purple_collector",
+		"projectexpansion:violet_matter"
+	],
+	"result": {
+		"id": "projectexpansion:violet_collector"
+	}
+}

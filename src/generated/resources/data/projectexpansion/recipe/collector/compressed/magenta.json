@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "projectexpansion:matter/magenta",
+	"pattern": [
+		"CCC",
+		"CCC",
+		"CCC"
+	],
+	"key": {
+		"C": "projectexpansion:magenta_collector"
+	},
+	"result": {
+		"id": "projectexpansion:magenta_compressed_collector"
+	}
+}
