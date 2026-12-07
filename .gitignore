@@ -18,3 +18,7 @@ libs/
 
 # Keep the wrapper jar
 !gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.vscode/
+.idea/
